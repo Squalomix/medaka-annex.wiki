@@ -13,7 +13,7 @@ December 4, 2023
 
 ▲ We have created a manual for the web server MedakaBase. You can view it 
 at the following URL:
-[Insert URL here]
+https://medakabase.nbrp.jp/static/MedakaBase_manual_En.pdf
 The manual is linked from the top page of MedakaBase.
 
 ▲ At the NBRP booth during the Molecular Biology Society Annual Meeting 
@@ -27,9 +27,8 @@ multiple genome sequence databases resulted in only partial search results.
 We have resolved this issue in late November.
 
 ▲ We have obtained and released genome information of the Pacific saury to be the outgroup 
-of the Oryzias genus, the saury. 
-Sequences https://treethinkers.nig.ac.jp/saira/
-Background note  http://bit.ly/46B1aHp
+of the Oryzias genus. 
+https://treethinkers.nig.ac.jp/saira/
 
 ***
 
