@@ -46,7 +46,7 @@ including useful tools and resources.
 ▲ We modified the existing gene model for Oryzias latipes Hd-rR
 to adapt to scRNA-seq with 10X Chromium system and released
 the resultant gene models (Morikami et al., unpublished).
-https://shorturl.at/wHKM7
+https://github.com/Squalomix/utr-modeling/
 
 ▲ We built a whole genome assembly for Oryzias mekongensis
 and also constructed a gene model, both of which have been 
