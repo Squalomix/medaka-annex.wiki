@@ -1,9 +1,9 @@
 # Medaka Omics News
 
-by NBRP Medaka Omics Team (National Institute of Genetics, Molecular Life History Research Laboratory)
-Twitter Account: https://twitter.com/NbrpMedakaOmix
-MedakaBase: https://medakabase.nbrp.jp/
-Medaka Omics Reference: https://github.com/Squalomix/medaka-annex
+by NBRP Medaka Omics Team (National Institute of Genetics, Molecular Life History Research Laboratory)<br>
+Twitter Account: https://twitter.com/NbrpMedakaOmix<br>
+MedakaBase: https://medakabase.nbrp.jp/<br>
+Medaka Omics Reference: https://github.com/Squalomix/medaka-annex<br>
 
 We are pleased to share the activities of the Medaka NBRP Omics Team.
 
