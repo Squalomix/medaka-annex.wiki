@@ -25,6 +25,7 @@ including MedakaBase, at the NBRP booth.
 ▲ There was an issue with the BLAST search in MedakaBase where selecting 
 multiple genome sequence databases resulted in only partial search results. 
 We have resolved this issue in late November.
+https://medakabase.nbrp.jp/tools/blast/
 
 ▲ We have obtained and released genome information of the Pacific saury to be the outgroup 
 of the Oryzias genus. 
