@@ -1,5 +1,3 @@
-# Medaka Omics News
-
 by NBRP Medaka Omics Team (National Institute of Genetics, Molecular Life History Research Laboratory)<br>
 <br>
 Twitter Account: https://twitter.com/NbrpMedakaOmix<br>
