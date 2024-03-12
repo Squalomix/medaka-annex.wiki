@@ -10,7 +10,7 @@ We are pleased to share the activities of the Medaka NBRP Omics Team.
 
 ***
 
-December 4, 2023
+December 4, 2023 (sent to Japanese users on this date)
 
 ▲ We have created a manual for the web server MedakaBase. You can view it 
 at the following URL:
@@ -25,16 +25,16 @@ including MedakaBase, at the NBRP booth.
 
 ▲ There was an issue with the BLAST search in MedakaBase where selecting 
 multiple genome sequence databases resulted in only partial search results. 
-We have resolved this issue in late November.
+We resolved this issue in late November.
 https://medakabase.nbrp.jp/tools/blast/
 
-▲ We have obtained and released genome information of the Pacific saury to be the outgroup 
-of the Oryzias genus. 
+▲ We have obtained and released genome information of the Pacific saury,
+a potential ideal outgroup of the Oryzias genus. 
 https://treethinkers.nig.ac.jp/saira/
 
 ***
 
-September 20, 2023
+September 20, 2023 (sent to Japanese users on this date)
 
 ▲ We launched MedakaBase https://medakabase.nbrp.jp/ in Winter 2022
 and announced its release at MBSJ conference. This resulted from 
